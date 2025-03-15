@@ -93,6 +93,17 @@ data/curios/recipes/ring_of_leech.json (Optional, create recipes in datapack or 
 ```
 
 This 2 examples in this :
+
 [resourcepack_prexample.zip](https://github.com/user-attachments/files/19263033/resourcepack_prexample.zip)
+
 [datapack_prexample.zip](https://github.com/user-attachments/files/19263034/datapack_prexample.zip)
 
+Finally testing Ring in game : 
+
+![2025-03-15_14 01 18](https://github.com/user-attachments/assets/cdb77205-8550-4e30-9281-3b756f697dd4)
+
+![2025-03-15_14 01 11](https://github.com/user-attachments/assets/836e95ab-f048-4742-ae16-46630106963b)
+
+![2025-03-15_14 01 28](https://github.com/user-attachments/assets/79f10494-017c-48f6-89d6-e53003a2de96)
+
+It works
