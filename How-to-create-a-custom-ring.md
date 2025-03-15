@@ -25,6 +25,7 @@ I copy `00FF99` and paste it in [HexaColor Website](https://www.mathsisfun.com/h
 ![hexaSite](https://github.com/user-attachments/assets/24cbdc7c-e2cb-4ea5-a0a4-5b8ec905d3a3)
 
 I copy `65433` and paste it after `#` -> lycanitesmobs:leech#65433
+
 But this requires an understanding of the code and digging through numerous files, and some mods have no public source.
 For this use the command getColorEffect in game like `/potionring getColorEffect lycanitesmobs:leech`, resulting in :
 
