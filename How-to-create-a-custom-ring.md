@@ -32,7 +32,15 @@ For this use the command getColorEffect in game like `/potionring getColorEffect
 ![2025-03-15_14 37 30](https://github.com/user-attachments/assets/79f41b0f-64ed-4c81-8c7e-fead090aaff0)
 
 It's the same result as in the code, click on green selection and when paste it you have the number 65433.
-For finalise the creation, create a ressource pack and data pack :
-- Ressource Pack (for Model and Lang Ring)
+For finalise the creation, create a resource pack and data pack :
+- Resource Pack (for Model and Lang Ring)
 - Data Pack (for Tags and Recipes)
+
+In resource pack create files :
+assets/potionring/lang/en_us.json (For Language Ring) :
+`{`
+  `"item.potionring.ring_of_leech": "Ring of Leech"`
+`}`
+
+assets/potionring/models/en_us.json
 
