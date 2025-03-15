@@ -7,7 +7,7 @@ The mod have 2 configs files :
 - potionring.txt (For create customs modded rings)
 
 Inside potionring.txt you can look here :
+![pr_config_empty](https://github.com/user-attachments/assets/c58df851-4e37-4c24-9f30-14ba2e16179d)
 
-`examplemod:example_effect#15182205
-
-examplemod:another_effect#12207722`
+For example I add a Leech Ring with Lycanites Mobs mod, resulting in :
+![pr_config_withleech](https://github.com/user-attachments/assets/462f6ec6-4346-4bed-8416-e7810b1cea6b)
