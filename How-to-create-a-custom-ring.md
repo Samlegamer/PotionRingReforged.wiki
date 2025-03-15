@@ -37,6 +37,7 @@ For finalise the creation, create a resource pack and data pack :
 - Data Pack (for Tags and Recipes)
 
 In resource pack create files :
+
 assets/potionring/lang/en_us.json (For Language Ring) :
 ```
 {
@@ -44,5 +45,54 @@ assets/potionring/lang/en_us.json (For Language Ring) :
 }
 ```
 
-assets/potionring/models/en_us.json
+assets/potionring/models/item/ring_of_leech.json (For Model Ring (It's the same in all vanilla ring))
+```
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "potionring:item/gold_ring",
+    "layer1": "potionring:item/gem_color",
+    "layer2": "potionring:item/gem_light"
+  }
+}
+```
+
+And in data pack :
+
+data/curios/tags/items/ring.json (Required for equip Ring)
+```
+{
+	"replace": "false",
+	"values": [
+	"potionring:ring_of_leech"]
+}
+```
+
+data/curios/recipes/ring_of_leech.json (Optional, create recipes in datapack or with CraftTweaker)
+```
+{
+  "type": "minecraft:crafting_shaped",
+  "group": "rings",
+  "pattern": [
+    " # ",
+    "#R#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "lycanitesmobs:cooked_chupacabra_meat"
+    },
+    "R": {
+      "item": "potionring:potion_ring"
+    }
+  },
+  "result": {
+    "item": "potionring:ring_of_leech"
+  }
+}
+```
+
+This 2 examples in this :
+[resourcepack_prexample.zip](https://github.com/user-attachments/files/19263033/resourcepack_prexample.zip)
+[datapack_prexample.zip](https://github.com/user-attachments/files/19263034/datapack_prexample.zip)
 
