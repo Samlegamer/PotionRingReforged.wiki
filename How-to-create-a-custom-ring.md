@@ -13,3 +13,7 @@ Inside potionring.txt you can look here :
 For example I add a Leech Ring with Lycanites Mobs mod, resulting in :
 
 ![pr_config_withleech](https://github.com/user-attachments/assets/462f6ec6-4346-4bed-8416-e7810b1cea6b)
+
+The file works like this: modid:effect#colorOfEffect
+For the modid:effect in this example is `lycanitesmobs:leech`
+And for color I look the [Source of Lycanites Mobs](https://gitlab.com/Lycanite/LycanitesMobs/-/blob/community-minecraft-1.16.5/src/main/java/com/lycanitesmobs/core/Effects.java)
