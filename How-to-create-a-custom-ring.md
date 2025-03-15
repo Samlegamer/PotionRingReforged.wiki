@@ -8,5 +8,5 @@ The mod have 2 configs files :
 
 Inside potionring.txt you can look here :
 
-`examplemod:example_effect#15182205`
-`examplemod:another_effect#12207722`
+`examplemod:example_effect#15182205
+examplemod:another_effect#12207722`
