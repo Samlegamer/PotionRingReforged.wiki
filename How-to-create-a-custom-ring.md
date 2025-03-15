@@ -106,4 +106,5 @@ Finally testing Ring in game :
 
 ![2025-03-15_14 01 28](https://github.com/user-attachments/assets/79f10494-017c-48f6-89d6-e53003a2de96)
 
-It works
+It works !
+For Modpack maker I recommend Paxi ([Forge](https://www.curseforge.com/minecraft/mc-mods/paxi) / [Fabric](https://www.curseforge.com/minecraft/mc-mods/paxi-fabric) / [NeoForge](https://www.curseforge.com/minecraft/mc-mods/paxi-neoforge)) for automatic adds
