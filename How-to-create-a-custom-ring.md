@@ -59,7 +59,7 @@ assets/potionring/models/item/ring_of_leech.json (For Model Ring (It's the same 
 
 And in data pack :
 
-data/curios/tags/items/ring.json (Required for equip Ring)
+data/curios/tags/items/ring.json (Required for equip Ring) (IN 1.21+ the correct path is data/curios/tags/item/ring.json)
 ```
 {
 	"replace": "false",
