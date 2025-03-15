@@ -38,9 +38,11 @@ For finalise the creation, create a resource pack and data pack :
 
 In resource pack create files :
 assets/potionring/lang/en_us.json (For Language Ring) :
-```{
+```
+{
   "item.potionring.ring_of_leech": "Ring of Leech"
-}```
+}
+```
 
 assets/potionring/models/en_us.json
 
