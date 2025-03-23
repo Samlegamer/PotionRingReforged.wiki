@@ -3,7 +3,7 @@ This tutorial explain what to do!
 
 First launch the game for generate configs files.
 The mod have 2 configs files :
-- potionring-common.toml (With one config for create slots ring)
+- potionring-common.toml (With one config for create slots ring (FORGE 1.16.5-1.19.4))
 - potionring.txt (For create customs modded rings)
 
 Inside potionring.txt you can look here :
