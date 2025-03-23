@@ -1,4 +1,4 @@
-In Potion Ring Reforged 2.0, you hava possibility to create custom ring with modded effect.
+In Potion Ring Reforged 2.0, you have possibility to create custom ring with modded effect.
 This tutorial explain what to do!
 
 First launch the game for generate configs files.
